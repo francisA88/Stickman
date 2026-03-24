@@ -1,0 +1,37 @@
+<Stickman>
+	<speed speed='4.107993647432502'/>
+	<Sync>
+		<arm1j1 angle='8'/>
+		<arm1j2 angle='-33'/>
+		<arm2j1 angle='-2'/>
+		<arm2j2 angle='132'/>
+		<leg1j1 angle='-40'/>
+		<leg1j2 angle='45'/>
+		<leg2j1 angle='-13'/>
+		<leg2j2 angle='8'/>
+		<ax_rot angle='-19'/>
+		<oposition x='10'/>
+		<oposition y='8'/>
+		<uax_rot angle='11'/>
+		<lrot angle='-5'/>
+	</Sync>
+	<speed speed='5.063525674960294'/>
+	<Sync>
+		<leg1j1 angle='-30'/>
+		<leg1j2 angle='-4'/>
+		<ax_rot angle='-10'/>
+		<oposition x='10'/>
+		<oposition y='-6'/>
+		<uax_rot angle='11'/>
+		<leg2j2 angle='67'/>
+		<leg2j1 angle='-40'/>
+		<arm1j1 angle='30'/>
+		<arm1j2 angle='-26'/>
+		<arm2j1 angle='-25'/>
+		<arm2j2 angle='156'/>
+	</Sync>
+	<arm1j1 angle='30'/>
+	<arm1j2 angle='-26'/>
+	<arm2j1 angle='-25'/>
+	<arm2j2 angle='156'/>
+</Stickman>

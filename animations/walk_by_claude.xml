@@ -1,0 +1,169 @@
+<Stickman>
+    <!-- WALKING CYCLE - Natural, fluid walking motion -->
+    
+    <!-- Initial stance - right leg forward, left leg back -->
+    <speed speed='4'/>
+    <Sync>
+        <oposition y='0'/>
+        <leg1j1 angle='35'/>
+        <leg1j2 angle='0'/>
+        <leg2j1 angle='-25'/>
+        <leg2j2 angle='45'/>
+        <arm1j1 angle='-20'/>
+        <arm1j2 angle='0'/>
+        <arm2j1 angle='25'/>
+        <arm2j2 angle='0'/>
+        <uax_rot angle='3'/>
+    </Sync>
+    
+    <!-- Walking loop - 2 complete steps -->
+    <Loop n='10'>
+        <!-- RIGHT LEG FORWARD PHASE -->
+        
+        <!-- Push off with back leg, body rises slightly -->
+        <speed speed='3.5'/>
+        <Sync>
+            <oposition y='3'/>
+            <leg1j1 angle='40'/>
+            <leg1j2 angle='5'/>
+            <leg2j1 angle='-35'/>
+            <leg2j2 angle='60'/>
+            <arm1j1 angle='-30'/>
+            <arm1j2 angle='15'/>
+            <arm2j1 angle='35'/>
+            <arm2j2 angle='-10'/>
+            <uax_rot angle='5'/>
+            <lrot angle='2'/>
+        </Sync>
+        
+        <!-- Mid-stride - legs passing, body at highest point -->
+        <speed speed='3'/>
+        <Sync>
+            <oposition y='5'/>
+            <leg1j1 angle='15'/>
+            <leg1j2 angle='10'/>
+            <leg2j1 angle='-15'/>
+            <leg2j2 angle='25'/>
+            <arm1j1 angle='-35'/>
+            <arm1j2 angle='20'/>
+            <arm2j1 angle='40'/>
+            <arm2j2 angle='-15'/>
+            <uax_rot angle='2'/>
+            <lrot angle='0'/>
+        </Sync>
+        
+        <!-- Right leg landing, weight transfer -->
+        <speed speed='3.5'/>
+        <Sync>
+            <oposition y='2'/>
+            <leg1j1 angle='-10'/>
+            <leg1j2 angle='20'/>
+            <leg2j1 angle='10'/>
+            <leg2j2 angle='15'/>
+            <arm1j1 angle='-25'/>
+            <arm1j2 angle='10'/>
+            <arm2j1 angle='30'/>
+            <arm2j2 angle='-5'/>
+            <uax_rot angle='-2'/>
+            <lrot angle='-2'/>
+        </Sync>
+        
+        <!-- Full weight on right leg, left leg beginning to swing -->
+        <speed speed='4'/>
+        <Sync>
+            <oposition y='0'/>
+            <leg1j1 angle='-25'/>
+            <leg1j2 angle='45'/>
+            <leg2j1 angle='35'/>
+            <leg2j2 angle='0'/>
+            <arm1j1 angle='25'/>
+            <arm1j2 angle='0'/>
+            <arm2j1 angle='-20'/>
+            <arm2j2 angle='0'/>
+            <uax_rot angle='-3'/>
+            <lrot angle='0'/>
+        </Sync>
+        
+        <!-- LEFT LEG FORWARD PHASE -->
+        
+        <!-- Push off with back leg (now right), body rises -->
+        <speed speed='3.5'/>
+        <Sync>
+            <oposition y='3'/>
+            <leg1j1 angle='-35'/>
+            <leg1j2 angle='60'/>
+            <leg2j1 angle='40'/>
+            <leg2j2 angle='5'/>
+            <arm1j1 angle='35'/>
+            <arm1j2 angle='-10'/>
+            <arm2j1 angle='-30'/>
+            <arm2j2 angle='15'/>
+            <uax_rot angle='-5'/>
+            <lrot angle='-2'/>
+        </Sync>
+        
+        <!-- Mid-stride - legs passing, body at highest -->
+        <speed speed='3'/>
+        <Sync>
+            <oposition y='5'/>
+            <leg1j1 angle='-15'/>
+            <leg1j2 angle='25'/>
+            <leg2j1 angle='15'/>
+            <leg2j2 angle='10'/>
+            <arm1j1 angle='40'/>
+            <arm1j2 angle='-15'/>
+            <arm2j1 angle='-35'/>
+            <arm2j2 angle='20'/>
+            <uax_rot angle='-2'/>
+            <lrot angle='0'/>
+        </Sync>
+        
+        <!-- Left leg landing, weight transfer -->
+        <speed speed='3.5'/>
+        <Sync>
+            <oposition y='2'/>
+            <leg1j1 angle='10'/>
+            <leg1j2 angle='15'/>
+            <leg2j1 angle='-10'/>
+            <leg2j2 angle='20'/>
+            <arm1j1 angle='30'/>
+            <arm1j2 angle='-5'/>
+            <arm2j1 angle='-25'/>
+            <arm2j2 angle='10'/>
+            <uax_rot angle='2'/>
+            <lrot angle='2'/>
+        </Sync>
+        
+        <!-- Full weight on left leg, right leg swinging forward -->
+        <speed speed='4'/>
+        <Sync>
+            <oposition y='0'/>
+            <leg1j1 angle='35'/>
+            <leg1j2 angle='0'/>
+            <leg2j1 angle='-25'/>
+            <leg2j2 angle='45'/>
+            <arm1j1 angle='-20'/>
+            <arm1j2 angle='0'/>
+            <arm2j1 angle='25'/>
+            <arm2j2 angle='0'/>
+            <uax_rot angle='3'/>
+            <lrot angle='0'/>
+        </Sync>
+    </Loop>
+    
+    <!-- Smooth stop - come to rest -->
+    <speed speed='4'/>
+    <Sync>
+        <oposition y='0'/>
+        <leg1j1 angle='0'/>
+        <leg1j2 angle='0'/>
+        <leg2j1 angle='0'/>
+        <leg2j2 angle='0'/>
+        <arm1j1 angle='0'/>
+        <arm1j2 angle='0'/>
+        <arm2j1 angle='0'/>
+        <arm2j2 angle='0'/>
+        <uax_rot angle='0'/>
+        <lrot angle='0'/>
+    </Sync>
+</Stickman>

@@ -1,0 +1,11 @@
+<Stickman>
+	<Sync>
+		<arm1j1 angle='-26'/>
+		<arm1j2 angle='-121'/>
+		<arm2j1 angle='-89'/>
+		<arm2j2 angle='-121'/>
+		<uax_rot angle='16'/>
+		<oposition y='3'/>
+		<ax_rot angle='7'/>
+	</Sync>
+</Stickman>

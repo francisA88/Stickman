@@ -1,0 +1,43 @@
+<Stickman>
+    <speed speed="4"/>
+    
+    <Loop n="10">
+        <Sync>
+            <leg1j1 angle="30"/>   <leg1j2 angle="0"/>    <leg2j1 angle="-20"/>  <leg2j2 angle="15"/>   <arm1j1 angle="-25"/>  <arm1j2 angle="-10"/>  <arm2j1 angle="25"/>   <arm2j2 angle="-45"/>  <oposition y="-3"/>
+        </Sync>
+
+        <Sync>
+            <leg1j1 angle="0"/>    <leg1j2 angle="5"/>    <leg2j1 angle="0"/>    <leg2j2 angle="50"/>   <arm1j1 angle="-5"/>
+            <arm1j2 angle="-5"/>
+            <arm2j1 angle="5"/>
+            <arm2j2 angle="-20"/>
+
+            <oposition y="2"/>
+        </Sync>
+
+        <Sync>
+            <leg1j1 angle="-20"/>  <leg1j2 angle="15"/>   <leg2j1 angle="30"/>   <leg2j2 angle="0"/>    <arm1j1 angle="25"/>   <arm1j2 angle="-45"/>  <arm2j1 angle="-25"/>  <arm2j2 angle="-10"/>  <oposition y="-3"/>
+        </Sync>
+
+        <Sync>
+            <leg1j1 angle="0"/>    <leg1j2 angle="50"/>   <leg2j1 angle="0"/>    <leg2j2 angle="5"/>    <arm1j1 angle="5"/>
+            <arm1j2 angle="-20"/>
+            <arm2j1 angle="-5"/>
+            <arm2j2 angle="-5"/>
+
+            <oposition y="2"/>
+        </Sync>
+    </Loop>
+    
+    <Sync>
+        <leg1j1 angle="0"/>
+        <leg1j2 angle="0"/>
+        <leg2j1 angle="0"/>
+        <leg2j2 angle="0"/>
+        <arm1j1 angle="0"/>
+        <arm1j2 angle="0"/>
+        <arm2j1 angle="0"/>
+        <arm2j2 angle="0"/>
+        <oposition y="0"/>
+    </Sync>
+</Stickman>

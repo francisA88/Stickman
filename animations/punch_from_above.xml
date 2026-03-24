@@ -1,0 +1,14 @@
+<Stickman>
+	<speed speed='8.93594494441503'/>
+	<Sync>
+		<arm1j1 angle='-109'/>
+		<arm1j2 angle='56'/>
+		<arm2j1 angle='-20'/>
+		<arm2j2 angle='-31'/>
+	</Sync>
+	<Sync>
+		<uax_rot angle='12'/>
+		<arm1j1 angle='-47'/>
+		<arm1j2 angle='-15'/>
+	</Sync>
+</Stickman>
